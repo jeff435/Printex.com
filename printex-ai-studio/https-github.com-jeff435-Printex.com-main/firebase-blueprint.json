@@ -1,0 +1,62 @@
+{
+  "entities": {
+    "Part": {
+      "title": "Part",
+      "description": "An industrial part in the inventory",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "partNumber": { "type": "string" },
+        "description": { "type": "string" },
+        "warehouse": { "type": "string" },
+        "status": { "type": "string", "enum": ["In Stock", "Low Stock", "Out of Stock"] },
+        "lastAction": { "type": "string" },
+        "quantity": { "type": "integer" },
+        "priceKsh": { "type": "number" },
+        "priceUsd": { "type": "number" },
+        "category": { "type": "string" }
+      },
+      "required": ["partNumber", "description", "quantity", "category"]
+    },
+    "HistoryEntry": {
+      "title": "HistoryEntry",
+      "description": "A log of stock movement",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "date": { "type": "string", "format": "date-time" },
+        "action": { "type": "string", "enum": ["Restock", "Dispatch", "Adjustment", "Creation"] },
+        "quantity": { "type": "integer" },
+        "user": { "type": "string" },
+        "note": { "type": "string" }
+      },
+      "required": ["date", "action", "quantity", "user"]
+    },
+    "User": {
+      "title": "User",
+      "description": "A system user",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "email": { "type": "string" },
+        "displayName": { "type": "string" },
+        "role": { "type": "string", "enum": ["admin", "manager", "staff"] }
+      },
+      "required": ["uid", "email"]
+    }
+  },
+  "firestore": {
+    "/parts/{partId}": {
+      "schema": "Part",
+      "description": "Collection of industrial parts"
+    },
+    "/parts/{partId}/history/{historyId}": {
+      "schema": "HistoryEntry",
+      "description": "Sub-collection of stock history per part"
+    },
+    "/users/{userId}": {
+      "schema": "User",
+      "description": "System users collection"
+    }
+  }
+}

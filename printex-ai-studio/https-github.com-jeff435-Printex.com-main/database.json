@@ -1,0 +1,2670 @@
+{
+  "parts": [
+    {
+      "id": "1",
+      "partNumber": "M2.184.1111/05",
+      "description": "5/2 way solenoid control valve",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "2 mins ago",
+      "quantity": 45,
+      "priceKsh": 14850,
+      "priceUsd": 30,
+      "category": "Valves & Cylinders",
+      "image": "/images/parts/M2.184.1111/05.jpg",
+      "history": [
+        {
+          "id": "h-1-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 45,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "partNumber": "M2.184.1121",
+      "description": "3/2 way normally closed valve",
+      "warehouse": "WH-South",
+      "status": "In Stock",
+      "lastAction": "14 mins ago",
+      "quantity": 12,
+      "priceKsh": 14850,
+      "priceUsd": 30,
+      "category": "Valves & Cylinders",
+      "image": "/images/parts/M2.184.1121.jpg",
+      "history": [
+        {
+          "id": "h-2-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 12,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "partNumber": "G2.184.0060",
+      "description": "Pneumatic feeder stop",
+      "warehouse": "WH-East",
+      "status": "Low Stock",
+      "lastAction": "1 hour ago",
+      "quantity": 5,
+      "priceKsh": 15200,
+      "priceUsd": 34,
+      "category": "Valves & Cylinders",
+      "image": "/images/parts/G2.184.0060.jpg",
+      "history": [
+        {
+          "id": "h-3-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 5,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "partNumber": "92.184.011",
+      "description": "Festo valve unit",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "3 hours ago",
+      "quantity": 8,
+      "priceKsh": 15000,
+      "priceUsd": 37,
+      "category": "Valves & Cylinders",
+      "image": "/images/parts/92.184.011.jpg",
+      "history": [
+        {
+          "id": "h-4-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 8,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "partNumber": "61.184.1133",
+      "description": "Vibrator control valve",
+      "warehouse": "WH-West",
+      "status": "In Stock",
+      "lastAction": "5 hours ago",
+      "quantity": 23,
+      "priceKsh": 15200,
+      "priceUsd": 35,
+      "category": "Valves & Cylinders",
+      "image": "/images/parts/61.184.1133.jpg",
+      "history": [
+        {
+          "id": "h-5-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 23,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "partNumber": "M2.184.1071/04",
+      "description": "Feeder stop mechanism",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "2 mins ago",
+      "quantity": 45,
+      "priceKsh": 15200,
+      "priceUsd": 34,
+      "category": "Valves & Cylinders",
+      "image": "/images/parts/M2.184.1071/04.jpg",
+      "history": [
+        {
+          "id": "h-6-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 45,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "partNumber": "61.184.1311/01",
+      "description": "High-flow solenoid valve",
+      "warehouse": "WH-South",
+      "status": "Low Stock",
+      "lastAction": "14 mins ago",
+      "quantity": 3,
+      "priceKsh": 17250,
+      "priceUsd": 28,
+      "category": "Valves & Cylinders",
+      "image": "/images/parts/61.184.1311/01.jpg",
+      "history": [
+        {
+          "id": "h-7-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 3,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "partNumber": "98.184.1051",
+      "description": "Solenoid valve with diagnostics",
+      "warehouse": "WH-East",
+      "status": "In Stock",
+      "lastAction": "1 hour ago",
+      "quantity": 15,
+      "priceKsh": 17250,
+      "priceUsd": 28,
+      "category": "Valves & Cylinders",
+      "image": "/images/parts/98.184.1051.jpg",
+      "history": [
+        {
+          "id": "h-8-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 15,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "partNumber": "00.580.4275/01",
+      "description": "Double-acting cylinder 80mm",
+      "warehouse": "WH-North",
+      "status": "Out of Stock",
+      "lastAction": "3 hours ago",
+      "quantity": 0,
+      "priceKsh": 32250,
+      "priceUsd": 77,
+      "category": "Valves & Cylinders",
+      "image": "/images/parts/00.580.4275/01.jpg",
+      "history": [
+        {
+          "id": "h-9-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 0,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "partNumber": "87.334.010",
+      "description": "Compact cylinder 50mm",
+      "warehouse": "WH-West",
+      "status": "In Stock",
+      "lastAction": "5 hours ago",
+      "quantity": 10,
+      "priceKsh": 0,
+      "priceUsd": 0,
+      "category": "Valves & Cylinders",
+      "image": "/images/parts/87.334.010.jpg",
+      "history": [
+        {
+          "id": "h-10-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 10,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "partNumber": "M2.184.1131/05",
+      "description": "Proportional control valve",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "2 mins ago",
+      "quantity": 4,
+      "priceKsh": 0,
+      "priceUsd": 0,
+      "category": "Valves & Cylinders",
+      "image": "/images/parts/M2.184.1131/05.jpg",
+      "history": [
+        {
+          "id": "h-11-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 4,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "partNumber": "00.580.3909/02",
+      "description": "Cylinder with guide",
+      "warehouse": "WH-South",
+      "status": "In Stock",
+      "lastAction": "14 mins ago",
+      "quantity": 12,
+      "priceKsh": 18250,
+      "priceUsd": 25,
+      "category": "Valves & Cylinders",
+      "image": "/images/parts/00.580.3909/02.jpg",
+      "history": [
+        {
+          "id": "h-12-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 12,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "partNumber": "F4.334.044",
+      "description": "Compact cylinder 40mm",
+      "warehouse": "WH-East",
+      "status": "Low Stock",
+      "lastAction": "1 hour ago",
+      "quantity": 2,
+      "priceKsh": 18250,
+      "priceUsd": 25,
+      "category": "Valves & Cylinders",
+      "image": "/images/parts/F4.334.044.jpg",
+      "history": [
+        {
+          "id": "h-13-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 2,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "partNumber": "87.334.007/01",
+      "description": "Cylinder with feedback",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "3 hours ago",
+      "quantity": 6,
+      "priceKsh": 18250,
+      "priceUsd": 25,
+      "category": "Valves & Cylinders",
+      "image": "/images/parts/87.334.007/01.jpg",
+      "history": [
+        {
+          "id": "h-14-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 6,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "partNumber": "L2.007.531",
+      "description": "Heavy-duty piston",
+      "warehouse": "WH-West",
+      "status": "Low Stock",
+      "lastAction": "5 hours ago",
+      "quantity": 1,
+      "priceKsh": 65000,
+      "priceUsd": 210,
+      "category": "Valves & Cylinders",
+      "image": "/images/parts/L2.007.531.jpg",
+      "history": [
+        {
+          "id": "h-15-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 1,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "partNumber": "00.580.3387",
+      "description": "Cylinder for CD102",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "2 mins ago",
+      "quantity": 8,
+      "priceKsh": 15400,
+      "priceUsd": 26,
+      "category": "Valves & Cylinders",
+      "image": "/images/parts/00.580.3387.jpg",
+      "history": [
+        {
+          "id": "h-16-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 8,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "partNumber": "61.184.1191",
+      "description": "Solenoid manifold 8-station",
+      "warehouse": "WH-South",
+      "status": "In Stock",
+      "lastAction": "14 mins ago",
+      "quantity": 5,
+      "priceKsh": 29500,
+      "priceUsd": 52,
+      "category": "Valves & Cylinders",
+      "image": "/images/parts/61.184.1191.jpg",
+      "history": [
+        {
+          "id": "h-17-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 5,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "partNumber": "BL-SM52",
+      "description": "Bellows for SM52",
+      "warehouse": "WH-East",
+      "status": "In Stock",
+      "lastAction": "1 hour ago",
+      "quantity": 100,
+      "priceKsh": 3000,
+      "priceUsd": 4.2,
+      "category": "Bellows & Screws",
+      "image": "/images/parts/BL-SM52.jpg",
+      "history": [
+        {
+          "id": "h-18-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 100,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "partNumber": "BL-SM74",
+      "description": "Bellows for SM74",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "3 hours ago",
+      "quantity": 80,
+      "priceKsh": 4250,
+      "priceUsd": 4.6,
+      "category": "Bellows & Screws",
+      "image": "/images/parts/BL-SM74.jpg",
+      "history": [
+        {
+          "id": "h-19-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 80,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "partNumber": "BL-CD74",
+      "description": "Bellows for CD74",
+      "warehouse": "WH-West",
+      "status": "In Stock",
+      "lastAction": "5 hours ago",
+      "quantity": 60,
+      "priceKsh": 4950,
+      "priceUsd": 4.6,
+      "category": "Bellows & Screws",
+      "image": "/images/parts/BL-CD74.jpg",
+      "history": [
+        {
+          "id": "h-20-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 60,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "partNumber": "BL-CD102",
+      "description": "Bellows for CD102",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "2 mins ago",
+      "quantity": 40,
+      "priceKsh": 6050,
+      "priceUsd": 4.8,
+      "category": "Bellows & Screws",
+      "image": "/images/parts/BL-CD102.jpg",
+      "history": [
+        {
+          "id": "h-21-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 40,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "partNumber": "BL-PM74",
+      "description": "Bellows for PM74",
+      "warehouse": "WH-South",
+      "status": "Low Stock",
+      "lastAction": "14 mins ago",
+      "quantity": 5,
+      "priceKsh": 3795,
+      "priceUsd": 2.8,
+      "category": "Bellows & Screws",
+      "image": "/images/parts/BL-PM74.jpg",
+      "history": [
+        {
+          "id": "h-22-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 5,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "partNumber": "AP-SM52",
+      "description": "Autoplate system SM52",
+      "warehouse": "WH-East",
+      "status": "In Stock",
+      "lastAction": "1 hour ago",
+      "quantity": 2,
+      "priceKsh": 0,
+      "priceUsd": 0,
+      "category": "Bellows & Screws",
+      "image": "/images/parts/AP-SM52.jpg",
+      "history": [
+        {
+          "id": "h-23-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 2,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "partNumber": "CPL-CLIPS",
+      "description": "Autoplate clips set",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "3 hours ago",
+      "quantity": 10,
+      "priceKsh": 0,
+      "priceUsd": 0,
+      "category": "Bellows & Screws",
+      "image": "/images/parts/CPL-CLIPS.jpg",
+      "history": [
+        {
+          "id": "h-24-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 10,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "25",
+      "partNumber": "SGL-CLIPS",
+      "description": "Single autoplate clips",
+      "warehouse": "WH-West",
+      "status": "In Stock",
+      "lastAction": "5 hours ago",
+      "quantity": 20,
+      "priceKsh": 0,
+      "priceUsd": 0,
+      "category": "Bellows & Screws",
+      "image": "/images/parts/SGL-CLIPS.jpg",
+      "history": [
+        {
+          "id": "h-25-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 20,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "26",
+      "partNumber": "F4.614.5565",
+      "description": "Friction wheels",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "2 mins ago",
+      "quantity": 15,
+      "priceKsh": 6150,
+      "priceUsd": 22,
+      "category": "Bellows & Screws",
+      "image": "/images/parts/F4.614.5565.jpg",
+      "history": [
+        {
+          "id": "h-26-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 15,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "27",
+      "partNumber": "L2.030.421",
+      "description": "Grub screws pack 100",
+      "warehouse": "WH-South",
+      "status": "In Stock",
+      "lastAction": "14 mins ago",
+      "quantity": 100,
+      "priceKsh": 1750,
+      "priceUsd": 1.2,
+      "category": "Bellows & Screws",
+      "image": "/images/parts/L2.030.421.jpg",
+      "history": [
+        {
+          "id": "h-27-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 100,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "28",
+      "partNumber": "LCK-SCR",
+      "description": "Locking screws pack 50",
+      "warehouse": "WH-East",
+      "status": "In Stock",
+      "lastAction": "1 hour ago",
+      "quantity": 50,
+      "priceKsh": 2950,
+      "priceUsd": 3.5,
+      "category": "Bellows & Screws",
+      "image": "/images/parts/LCK-SCR.jpg",
+      "history": [
+        {
+          "id": "h-28-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 50,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "29",
+      "partNumber": "DMP-CD74",
+      "description": "Damper screws CD74",
+      "warehouse": "WH-North",
+      "status": "Low Stock",
+      "lastAction": "3 hours ago",
+      "quantity": 3,
+      "priceKsh": 9075,
+      "priceUsd": 11,
+      "category": "Bellows & Screws",
+      "image": "/images/parts/DMP-CD74.jpg",
+      "history": [
+        {
+          "id": "h-29-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 3,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "30",
+      "partNumber": "DMP-GEN",
+      "description": "Damper screws universal",
+      "warehouse": "WH-West",
+      "status": "In Stock",
+      "lastAction": "5 hours ago",
+      "quantity": 12,
+      "priceKsh": 0,
+      "priceUsd": 0,
+      "category": "Bellows & Screws",
+      "image": "/images/parts/DMP-GEN.jpg",
+      "history": [
+        {
+          "id": "h-30-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 12,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "31",
+      "partNumber": "DMP-SM52",
+      "description": "Damper screws SM52",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "2 mins ago",
+      "quantity": 8,
+      "priceKsh": 0,
+      "priceUsd": 0,
+      "category": "Bellows & Screws",
+      "image": "/images/parts/DMP-SM52.jpg",
+      "history": [
+        {
+          "id": "h-31-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 8,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "32",
+      "partNumber": "TORS-SPR",
+      "description": "Torsional springs",
+      "warehouse": "WH-South",
+      "status": "Low Stock",
+      "lastAction": "14 mins ago",
+      "quantity": 4,
+      "priceKsh": 4000,
+      "priceUsd": 4.8,
+      "category": "Bellows & Screws",
+      "image": "/images/parts/TORS-SPR.jpg",
+      "history": [
+        {
+          "id": "h-32-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 4,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "33",
+      "partNumber": "DS.196.2015",
+      "description": "Technotrans controller",
+      "warehouse": "WH-East",
+      "status": "In Stock",
+      "lastAction": "1 hour ago",
+      "quantity": 1,
+      "priceKsh": 12750,
+      "priceUsd": 11,
+      "category": "Bellows & Screws",
+      "image": "/images/parts/DS.196.2015.jpg",
+      "history": [
+        {
+          "id": "h-33-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 1,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "34",
+      "partNumber": "M2.006.001",
+      "description": "Worm gear",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "3 hours ago",
+      "quantity": 5,
+      "priceKsh": 5500,
+      "priceUsd": 8.5,
+      "category": "Gears & Suckers",
+      "image": "/images/parts/M2.006.001.jpg",
+      "history": [
+        {
+          "id": "h-34-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 5,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "35",
+      "partNumber": "42.006.029",
+      "description": "Worm gear assembly",
+      "warehouse": "WH-West",
+      "status": "In Stock",
+      "lastAction": "5 hours ago",
+      "quantity": 2,
+      "priceKsh": 5800,
+      "priceUsd": 8.5,
+      "category": "Gears & Suckers",
+      "image": "/images/parts/42.006.029.jpg",
+      "history": [
+        {
+          "id": "h-35-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 2,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "37",
+      "partNumber": "BLK-CUP",
+      "description": "Block cups pack 50",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "2 mins ago",
+      "quantity": 50,
+      "priceKsh": 100,
+      "priceUsd": 0.1,
+      "category": "Gears & Suckers",
+      "image": "/images/parts/BLK-CUP.jpg",
+      "history": [
+        {
+          "id": "h-37-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 50,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "38",
+      "partNumber": "42.016.072",
+      "description": "Feeder suckers pack 100",
+      "warehouse": "WH-South",
+      "status": "In Stock",
+      "lastAction": "14 mins ago",
+      "quantity": 100,
+      "priceKsh": 100,
+      "priceUsd": 0.1,
+      "category": "Gears & Suckers",
+      "image": "/images/parts/42.016.072.jpg",
+      "history": [
+        {
+          "id": "h-38-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 100,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "39",
+      "partNumber": "CUP-SUCK",
+      "description": "Cup suckers pack 200",
+      "warehouse": "WH-East",
+      "status": "In Stock",
+      "lastAction": "1 hour ago",
+      "quantity": 200,
+      "priceKsh": 350,
+      "priceUsd": 0.1,
+      "category": "Gears & Suckers",
+      "image": "/images/parts/CUP-SUCK.jpg",
+      "history": [
+        {
+          "id": "h-39-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 200,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "40",
+      "partNumber": "BRG-CD74",
+      "description": "Bearing for CD74",
+      "warehouse": "WH-North",
+      "status": "Low Stock",
+      "lastAction": "3 hours ago",
+      "quantity": 3,
+      "priceKsh": 9310,
+      "priceUsd": 38,
+      "category": "Gears & Suckers",
+      "image": "/images/parts/BRG-CD74.jpg",
+      "history": [
+        {
+          "id": "h-40-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 3,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "41",
+      "partNumber": "GR-CD74",
+      "description": "Drive gear for CD74",
+      "warehouse": "WH-West",
+      "status": "In Stock",
+      "lastAction": "5 hours ago",
+      "quantity": 4,
+      "priceKsh": 30450,
+      "priceUsd": 87,
+      "category": "Gears & Suckers",
+      "image": "/images/parts/GR-CD74.jpg",
+      "history": [
+        {
+          "id": "h-41-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 4,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "42",
+      "partNumber": "RB-SUCK-08",
+      "description": "Rubber sucker 0.8mm",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "2 mins ago",
+      "quantity": 100,
+      "priceKsh": 100,
+      "priceUsd": 0.2,
+      "category": "Gears & Suckers",
+      "image": "/images/parts/RB-SUCK-08.jpg",
+      "history": [
+        {
+          "id": "h-42-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 100,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "43",
+      "partNumber": "RB-SUCK-10",
+      "description": "Rubber sucker 1.0mm",
+      "warehouse": "WH-South",
+      "status": "In Stock",
+      "lastAction": "14 mins ago",
+      "quantity": 100,
+      "priceKsh": 100,
+      "priceUsd": 0.2,
+      "category": "Gears & Suckers",
+      "image": "/images/parts/RB-SUCK-10.jpg",
+      "history": [
+        {
+          "id": "h-43-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 100,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "44",
+      "partNumber": "DIA-CLIP",
+      "description": "Diaphragm clips",
+      "warehouse": "WH-East",
+      "status": "In Stock",
+      "lastAction": "1 hour ago",
+      "quantity": 24,
+      "priceKsh": 13500,
+      "priceUsd": 20,
+      "category": "Gears & Suckers",
+      "image": "/images/parts/DIA-CLIP.jpg",
+      "history": [
+        {
+          "id": "h-44-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 24,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "45",
+      "partNumber": "F-229817",
+      "description": "Cam follower CD74/CD102",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "3 hours ago",
+      "quantity": 12,
+      "priceKsh": 14750,
+      "priceUsd": 30,
+      "category": "Cam Followers",
+      "image": "/images/parts/F-229817.jpg",
+      "history": [
+        {
+          "id": "h-45-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 12,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "46",
+      "partNumber": "00.550.1471",
+      "description": "Cam follower SM74",
+      "warehouse": "WH-West",
+      "status": "In Stock",
+      "lastAction": "5 hours ago",
+      "quantity": 10,
+      "priceKsh": 11250,
+      "priceUsd": 24,
+      "category": "Cam Followers",
+      "image": "/images/parts/00.550.1471.jpg",
+      "history": [
+        {
+          "id": "h-46-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 10,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "47",
+      "partNumber": "00.550.1505",
+      "description": "Cam follower SM52",
+      "warehouse": "WH-North",
+      "status": "Low Stock",
+      "lastAction": "2 mins ago",
+      "quantity": 4,
+      "priceKsh": 6000,
+      "priceUsd": 6,
+      "category": "Cam Followers",
+      "image": "/images/parts/00.550.1505.jpg",
+      "history": [
+        {
+          "id": "h-47-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 4,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "48",
+      "partNumber": "00.550.0478",
+      "description": "Cam follower SM74 heavy",
+      "warehouse": "WH-South",
+      "status": "In Stock",
+      "lastAction": "14 mins ago",
+      "quantity": 8,
+      "priceKsh": 11250,
+      "priceUsd": 24,
+      "category": "Cam Followers",
+      "image": "/images/parts/00.550.0478.jpg",
+      "history": [
+        {
+          "id": "h-48-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 8,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "49",
+      "partNumber": "M2.015.848f",
+      "description": "Suction tapes set of 4",
+      "warehouse": "WH-East",
+      "status": "In Stock",
+      "lastAction": "1 hour ago",
+      "quantity": 20,
+      "priceKsh": 4800,
+      "priceUsd": 6,
+      "category": "Tapes & Nozzles",
+      "image": "/images/parts/M2.015.848f.jpg",
+      "history": [
+        {
+          "id": "h-49-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 20,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "50",
+      "partNumber": "F2.028.267",
+      "description": "Lifting nozzles pack 10",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "3 hours ago",
+      "quantity": 30,
+      "priceKsh": 8880,
+      "priceUsd": 2.6,
+      "category": "Tapes & Nozzles",
+      "image": "/images/parts/F2.028.267.jpg",
+      "history": [
+        {
+          "id": "h-50-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 30,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "51",
+      "partNumber": "G2.028.010/04",
+      "description": "SM52 lifting nozzles",
+      "warehouse": "WH-West",
+      "status": "In Stock",
+      "lastAction": "5 hours ago",
+      "quantity": 25,
+      "priceKsh": 1750,
+      "priceUsd": 2.5,
+      "category": "Tapes & Nozzles",
+      "image": "/images/parts/G2.028.010/04.jpg",
+      "history": [
+        {
+          "id": "h-51-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 25,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "52",
+      "partNumber": "VRT-PERF",
+      "description": "Perforating blade",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "2 mins ago",
+      "quantity": 5,
+      "priceKsh": 12800,
+      "priceUsd": 0,
+      "category": "Tapes & Nozzles",
+      "image": "/images/parts/VRT-PERF.jpg",
+      "history": [
+        {
+          "id": "h-52-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 5,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "53",
+      "partNumber": "BLK-HK",
+      "description": "Blanket hooks pack 10",
+      "warehouse": "WH-South",
+      "status": "In Stock",
+      "lastAction": "14 mins ago",
+      "quantity": 50,
+      "priceKsh": 3150,
+      "priceUsd": 2,
+      "category": "Tapes & Nozzles",
+      "image": "/images/parts/BLK-HK.jpg",
+      "history": [
+        {
+          "id": "h-53-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 50,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "54",
+      "partNumber": "BLK-HK-GTO",
+      "description": "Blanket hooks GTO",
+      "warehouse": "WH-East",
+      "status": "In Stock",
+      "lastAction": "1 hour ago",
+      "quantity": 40,
+      "priceKsh": 3150,
+      "priceUsd": 2,
+      "category": "Tapes & Nozzles",
+      "image": "/images/parts/BLK-HK-GTO.jpg",
+      "history": [
+        {
+          "id": "h-54-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 40,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "55",
+      "partNumber": "BLK-HK-SM",
+      "description": "Blanket hooks SM",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "3 hours ago",
+      "quantity": 35,
+      "priceKsh": 3150,
+      "priceUsd": 2,
+      "category": "Tapes & Nozzles",
+      "image": "/images/parts/BLK-HK-SM.jpg",
+      "history": [
+        {
+          "id": "h-55-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 35,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "56",
+      "partNumber": "BLK-HK-CD",
+      "description": "Blanket hooks CD",
+      "warehouse": "WH-West",
+      "status": "In Stock",
+      "lastAction": "5 hours ago",
+      "quantity": 30,
+      "priceKsh": 3150,
+      "priceUsd": 2,
+      "category": "Tapes & Nozzles",
+      "image": "/images/parts/BLK-HK-CD.jpg",
+      "history": [
+        {
+          "id": "h-56-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 30,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "57",
+      "partNumber": "CYL-HD-HD",
+      "description": "Cylinder head universal fit",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "1 day ago",
+      "quantity": 10,
+      "priceKsh": 10500,
+      "priceUsd": 12,
+      "category": "Tapes & Nozzles",
+      "image": "/images/parts/CYL-HD-HD.jpg",
+      "history": [
+        {
+          "id": "h-57-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 10,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "58",
+      "partNumber": "CYL-HD-CD74",
+      "description": "Cylinder head for CD74 press",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "1 day ago",
+      "quantity": 10,
+      "priceKsh": 10500,
+      "priceUsd": 12,
+      "category": "Tapes & Nozzles",
+      "image": "/images/parts/CYL-HD-CD74.jpg",
+      "history": [
+        {
+          "id": "h-58-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 10,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "59",
+      "partNumber": "CYL-HD-CD102",
+      "description": "Cylinder head for CD102 press",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "1 day ago",
+      "quantity": 10,
+      "priceKsh": 10500,
+      "priceUsd": 12,
+      "category": "Tapes & Nozzles",
+      "image": "/images/parts/CYL-HD-CD102.jpg",
+      "history": [
+        {
+          "id": "h-59-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 10,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "60",
+      "partNumber": "CYL-HD-SM74",
+      "description": "Cylinder head for SM74 press",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "1 day ago",
+      "quantity": 10,
+      "priceKsh": 10500,
+      "priceUsd": 12,
+      "category": "Tapes & Nozzles",
+      "image": "/images/parts/CYL-HD-SM74.jpg",
+      "history": [
+        {
+          "id": "h-60-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 10,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "61",
+      "partNumber": "CYL-HD-SM102",
+      "description": "Cylinder head for SM102 press",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "1 day ago",
+      "quantity": 10,
+      "priceKsh": 10500,
+      "priceUsd": 12,
+      "category": "Tapes & Nozzles",
+      "image": "/images/parts/CYL-HD-SM102.jpg",
+      "history": [
+        {
+          "id": "h-61-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 10,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "62",
+      "partNumber": "CYL-HD-SM52",
+      "description": "Cylinder head for SM52 press",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "1 day ago",
+      "quantity": 10,
+      "priceKsh": 10500,
+      "priceUsd": 12,
+      "category": "Tapes & Nozzles",
+      "image": "/images/parts/CYL-HD-SM52.jpg",
+      "history": [
+        {
+          "id": "h-62-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 10,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "63",
+      "partNumber": "CYL-HD-PM74",
+      "description": "Cylinder head for PM74 press",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "1 day ago",
+      "quantity": 10,
+      "priceKsh": 10500,
+      "priceUsd": 12,
+      "category": "Tapes & Nozzles",
+      "image": "/images/parts/CYL-HD-PM74.jpg",
+      "history": [
+        {
+          "id": "h-63-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 10,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "64",
+      "partNumber": "CYL-HD-GTO",
+      "description": "Cylinder head for GTO press",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "1 day ago",
+      "quantity": 10,
+      "priceKsh": 10500,
+      "priceUsd": 12,
+      "category": "Tapes & Nozzles",
+      "image": "/images/parts/CYL-HD-GTO.jpg",
+      "history": [
+        {
+          "id": "h-64-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 10,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "65",
+      "partNumber": "CYL-HD-XL105",
+      "description": "Cylinder head for XL105 press",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "1 day ago",
+      "quantity": 10,
+      "priceKsh": 10500,
+      "priceUsd": 12,
+      "category": "Tapes & Nozzles",
+      "image": "/images/parts/CYL-HD-XL105.jpg",
+      "history": [
+        {
+          "id": "h-65-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 10,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "66",
+      "partNumber": "CYL-HD-SPD",
+      "description": "Cylinder head for Speedmaster press",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "1 day ago",
+      "quantity": 10,
+      "priceKsh": 10500,
+      "priceUsd": 12,
+      "category": "Tapes & Nozzles",
+      "image": "/images/parts/CYL-HD-SPD.jpg",
+      "history": [
+        {
+          "id": "h-66-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 10,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "67",
+      "partNumber": "CYL-HD-DOM",
+      "description": "Cylinder head for Dominant press",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "1 day ago",
+      "quantity": 10,
+      "priceKsh": 10500,
+      "priceUsd": 12,
+      "category": "Tapes & Nozzles",
+      "image": "/images/parts/CYL-HD-DOM.jpg",
+      "history": [
+        {
+          "id": "h-67-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 10,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "68",
+      "partNumber": "CYL-HD-RAP",
+      "description": "Cylinder head for Rapida press",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "1 day ago",
+      "quantity": 10,
+      "priceKsh": 10500,
+      "priceUsd": 12,
+      "category": "Tapes & Nozzles",
+      "image": "/images/parts/CYL-HD-RAP.jpg",
+      "history": [
+        {
+          "id": "h-68-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 10,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "69",
+      "partNumber": "CYL-HD-RYO",
+      "description": "Cylinder head for Ryobi press",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "1 day ago",
+      "quantity": 10,
+      "priceKsh": 10500,
+      "priceUsd": 12,
+      "category": "Tapes & Nozzles",
+      "image": "/images/parts/CYL-HD-RYO.jpg",
+      "history": [
+        {
+          "id": "h-69-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 10,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "70",
+      "partNumber": "CYL-HD-KOM",
+      "description": "Cylinder head for Komori press",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "1 day ago",
+      "quantity": 10,
+      "priceKsh": 10500,
+      "priceUsd": 12,
+      "category": "Tapes & Nozzles",
+      "image": "/images/parts/CYL-HD-KOM.jpg",
+      "history": [
+        {
+          "id": "h-70-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 10,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "71",
+      "partNumber": "CYL-HD-MIT",
+      "description": "Cylinder head for Mitsubishi press",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "1 day ago",
+      "quantity": 10,
+      "priceKsh": 10500,
+      "priceUsd": 12,
+      "category": "Tapes & Nozzles",
+      "image": "/images/parts/CYL-HD-MIT.jpg",
+      "history": [
+        {
+          "id": "h-71-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 10,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "72",
+      "partNumber": "CYL-HD-SHIN",
+      "description": "Cylinder head for Shinohara press",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "1 day ago",
+      "quantity": 10,
+      "priceKsh": 10500,
+      "priceUsd": 12,
+      "category": "Tapes & Nozzles",
+      "image": "/images/parts/CYL-HD-SHIN.jpg",
+      "history": [
+        {
+          "id": "h-72-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 10,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "73",
+      "partNumber": "CYL-HD-SAK",
+      "description": "Cylinder head for Sakurai press",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "1 day ago",
+      "quantity": 10,
+      "priceKsh": 10500,
+      "priceUsd": 12,
+      "category": "Tapes & Nozzles",
+      "image": "/images/parts/CYL-HD-SAK.jpg",
+      "history": [
+        {
+          "id": "h-73-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 10,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "74",
+      "partNumber": "CYL-HD-AKI",
+      "description": "Cylinder head for Akiyama press",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "1 day ago",
+      "quantity": 10,
+      "priceKsh": 10500,
+      "priceUsd": 12,
+      "category": "Tapes & Nozzles",
+      "image": "/images/parts/CYL-HD-AKI.jpg",
+      "history": [
+        {
+          "id": "h-74-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 10,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "75",
+      "partNumber": "CYL-HD-ROL",
+      "description": "Cylinder head for Roland press",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "1 day ago",
+      "quantity": 10,
+      "priceKsh": 10500,
+      "priceUsd": 12,
+      "category": "Tapes & Nozzles",
+      "image": "/images/parts/CYL-HD-ROL.jpg",
+      "history": [
+        {
+          "id": "h-75-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 10,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "76",
+      "partNumber": "CYL-HD-KBA",
+      "description": "Cylinder head for KBA press",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "1 day ago",
+      "quantity": 10,
+      "priceKsh": 10500,
+      "priceUsd": 12,
+      "category": "Tapes & Nozzles",
+      "image": "/images/parts/CYL-HD-KBA.jpg",
+      "history": [
+        {
+          "id": "h-76-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 10,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "77",
+      "partNumber": "CYL-HD-MAN",
+      "description": "Cylinder head for Manroland press",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "1 day ago",
+      "quantity": 10,
+      "priceKsh": 10500,
+      "priceUsd": 12,
+      "category": "Tapes & Nozzles",
+      "image": "/images/parts/CYL-HD-MAN.jpg",
+      "history": [
+        {
+          "id": "h-77-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 10,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "78",
+      "partNumber": "CYL-HD-OMC",
+      "description": "Cylinder head for OMCSA press",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "1 day ago",
+      "quantity": 10,
+      "priceKsh": 10500,
+      "priceUsd": 12,
+      "category": "Tapes & Nozzles",
+      "image": "/images/parts/CYL-HD-OMC.jpg",
+      "history": [
+        {
+          "id": "h-78-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 10,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "79",
+      "partNumber": "CYL-HD-SOL",
+      "description": "Cylinder head for Solna press",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "1 day ago",
+      "quantity": 10,
+      "priceKsh": 10500,
+      "priceUsd": 12,
+      "category": "Tapes & Nozzles",
+      "image": "/images/parts/CYL-HD-SOL.jpg",
+      "history": [
+        {
+          "id": "h-79-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 10,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "80",
+      "partNumber": "CYL-HD-MIL",
+      "description": "Cylinder head for Miller press",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "1 day ago",
+      "quantity": 10,
+      "priceKsh": 10500,
+      "priceUsd": 12,
+      "category": "Tapes & Nozzles",
+      "image": "/images/parts/CYL-HD-MIL.jpg",
+      "history": [
+        {
+          "id": "h-80-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 10,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "81",
+      "partNumber": "CYL-HD-ATF",
+      "description": "Cylinder head for ATF press",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "1 day ago",
+      "quantity": 10,
+      "priceKsh": 10500,
+      "priceUsd": 12,
+      "category": "Tapes & Nozzles",
+      "image": "/images/parts/CYL-HD-ATF.jpg",
+      "history": [
+        {
+          "id": "h-81-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 10,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "82",
+      "partNumber": "CYL-HD-UNIVERSAL",
+      "description": "Cylinder head universal variant",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "1 day ago",
+      "quantity": 10,
+      "priceKsh": 10500,
+      "priceUsd": 12,
+      "category": "Tapes & Nozzles",
+      "image": "/images/parts/CYL-HD-UNIVERSAL.jpg",
+      "history": [
+        {
+          "id": "h-82-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 10,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "83",
+      "partNumber": "INK-ROL",
+      "description": "Ink roller",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "2 mins ago",
+      "quantity": 20,
+      "priceKsh": 7500,
+      "priceUsd": 15,
+      "category": "Rollers & Motors",
+      "image": "/images/parts/INK-ROL.jpg",
+      "history": [
+        {
+          "id": "h-83-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 20,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "84",
+      "partNumber": "DMP-ROL",
+      "description": "Dampening roller",
+      "warehouse": "WH-South",
+      "status": "In Stock",
+      "lastAction": "14 mins ago",
+      "quantity": 18,
+      "priceKsh": 8200,
+      "priceUsd": 16,
+      "category": "Rollers & Motors",
+      "image": "/images/parts/DMP-ROL.jpg",
+      "history": [
+        {
+          "id": "h-84-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 18,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "85",
+      "partNumber": "OSC-ROL",
+      "description": "Oscillator roller",
+      "warehouse": "WH-East",
+      "status": "In Stock",
+      "lastAction": "1 hour ago",
+      "quantity": 15,
+      "priceKsh": 9500,
+      "priceUsd": 18,
+      "category": "Rollers & Motors",
+      "image": "/images/parts/OSC-ROL.jpg",
+      "history": [
+        {
+          "id": "h-85-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 15,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "86",
+      "partNumber": "VIB-ROL",
+      "description": "Vibrator roller",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "3 hours ago",
+      "quantity": 12,
+      "priceKsh": 8880,
+      "priceUsd": 17,
+      "category": "Rollers & Motors",
+      "image": "/images/parts/VIB-ROL.jpg",
+      "history": [
+        {
+          "id": "h-86-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 12,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "87",
+      "partNumber": "FRM-ROL",
+      "description": "Form roller",
+      "warehouse": "WH-West",
+      "status": "Low Stock",
+      "lastAction": "5 hours ago",
+      "quantity": 4,
+      "priceKsh": 7200,
+      "priceUsd": 14,
+      "category": "Rollers & Motors",
+      "image": "/images/parts/FRM-ROL.jpg",
+      "history": [
+        {
+          "id": "h-87-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 4,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "88",
+      "partNumber": "PLT-GEAR",
+      "description": "Plate cylinder gear",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "2 mins ago",
+      "quantity": 8,
+      "priceKsh": 12500,
+      "priceUsd": 25,
+      "category": "Rollers & Motors",
+      "image": "/images/parts/PLT-GEAR.jpg",
+      "history": [
+        {
+          "id": "h-88-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 8,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "89",
+      "partNumber": "BLK-GEAR",
+      "description": "Blanket cylinder gear",
+      "warehouse": "WH-South",
+      "status": "In Stock",
+      "lastAction": "14 mins ago",
+      "quantity": 6,
+      "priceKsh": 13500,
+      "priceUsd": 27,
+      "category": "Rollers & Motors",
+      "image": "/images/parts/BLK-GEAR.jpg",
+      "history": [
+        {
+          "id": "h-89-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 6,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "90",
+      "partNumber": "IMP-GEAR",
+      "description": "Impression cylinder gear",
+      "warehouse": "WH-East",
+      "status": "In Stock",
+      "lastAction": "1 hour ago",
+      "quantity": 5,
+      "priceKsh": 14500,
+      "priceUsd": 29,
+      "category": "Rollers & Motors",
+      "image": "/images/parts/IMP-GEAR.jpg",
+      "history": [
+        {
+          "id": "h-90-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 5,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "91",
+      "partNumber": "INK-PMP",
+      "description": "Ink pump",
+      "warehouse": "WH-North",
+      "status": "Low Stock",
+      "lastAction": "3 hours ago",
+      "quantity": 2,
+      "priceKsh": 18500,
+      "priceUsd": 37,
+      "category": "Rollers & Motors",
+      "image": "/images/parts/INK-PMP.jpg",
+      "history": [
+        {
+          "id": "h-91-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 2,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "92",
+      "partNumber": "DMP-PMP",
+      "description": "Dampening pump",
+      "warehouse": "WH-West",
+      "status": "In Stock",
+      "lastAction": "5 hours ago",
+      "quantity": 4,
+      "priceKsh": 17500,
+      "priceUsd": 35,
+      "category": "Rollers & Motors",
+      "image": "/images/parts/DMP-PMP.jpg",
+      "history": [
+        {
+          "id": "h-92-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 4,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "93",
+      "partNumber": "INK-KNF",
+      "description": "Ink knife",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "2 mins ago",
+      "quantity": 30,
+      "priceKsh": 4500,
+      "priceUsd": 9,
+      "category": "Rollers & Motors",
+      "image": "/images/parts/INK-KNF.jpg",
+      "history": [
+        {
+          "id": "h-93-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 30,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "94",
+      "partNumber": "DMP-KNF",
+      "description": "Dampening knife",
+      "warehouse": "WH-South",
+      "status": "In Stock",
+      "lastAction": "14 mins ago",
+      "quantity": 25,
+      "priceKsh": 4200,
+      "priceUsd": 8.5,
+      "category": "Rollers & Motors",
+      "image": "/images/parts/DMP-KNF.jpg",
+      "history": [
+        {
+          "id": "h-94-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 25,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "95",
+      "partNumber": "INK-DCT",
+      "description": "Ink duct roller",
+      "warehouse": "WH-East",
+      "status": "In Stock",
+      "lastAction": "1 hour ago",
+      "quantity": 10,
+      "priceKsh": 12500,
+      "priceUsd": 25,
+      "category": "Rollers & Motors",
+      "image": "/images/parts/INK-DCT.jpg",
+      "history": [
+        {
+          "id": "h-95-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 10,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "96",
+      "partNumber": "DMP-DCT",
+      "description": "Dampening duct roller",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "3 hours ago",
+      "quantity": 12,
+      "priceKsh": 11500,
+      "priceUsd": 23,
+      "category": "Rollers & Motors",
+      "image": "/images/parts/DMP-DCT.jpg",
+      "history": [
+        {
+          "id": "h-96-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 12,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "97",
+      "partNumber": "INK-AGT",
+      "description": "Ink agitator",
+      "warehouse": "WH-West",
+      "status": "In Stock",
+      "lastAction": "5 hours ago",
+      "quantity": 8,
+      "priceKsh": 15500,
+      "priceUsd": 31,
+      "category": "Rollers & Motors",
+      "image": "/images/parts/INK-AGT.jpg",
+      "history": [
+        {
+          "id": "h-97-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 8,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "98",
+      "partNumber": "DMP-AGT",
+      "description": "Dampening agitator",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "2 mins ago",
+      "quantity": 10,
+      "priceKsh": 14500,
+      "priceUsd": 29,
+      "category": "Rollers & Motors",
+      "image": "/images/parts/DMP-AGT.jpg",
+      "history": [
+        {
+          "id": "h-98-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 10,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "99",
+      "partNumber": "INK-LVL",
+      "description": "Ink level sensor",
+      "warehouse": "WH-South",
+      "status": "In Stock",
+      "lastAction": "14 mins ago",
+      "quantity": 20,
+      "priceKsh": 8500,
+      "priceUsd": 17,
+      "category": "Rollers & Motors",
+      "image": "/images/parts/INK-LVL.jpg",
+      "history": [
+        {
+          "id": "h-99-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 20,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "100",
+      "partNumber": "DMP-LVL",
+      "description": "Dampening level sensor",
+      "warehouse": "WH-East",
+      "status": "Low Stock",
+      "lastAction": "1 hour ago",
+      "quantity": 5,
+      "priceKsh": 8200,
+      "priceUsd": 16,
+      "category": "Rollers & Motors",
+      "image": "/images/parts/DMP-LVL.jpg",
+      "history": [
+        {
+          "id": "h-100-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 5,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "101",
+      "partNumber": "INK-FLT",
+      "description": "Ink filter",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "3 hours ago",
+      "quantity": 100,
+      "priceKsh": 2500,
+      "priceUsd": 5,
+      "category": "Rollers & Motors",
+      "image": "/images/parts/INK-FLT.jpg",
+      "history": [
+        {
+          "id": "h-101-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 100,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "102",
+      "partNumber": "DMP-FLT",
+      "description": "Dampening filter",
+      "warehouse": "WH-West",
+      "status": "In Stock",
+      "lastAction": "5 hours ago",
+      "quantity": 80,
+      "priceKsh": 2300,
+      "priceUsd": 4.5,
+      "category": "Rollers & Motors",
+      "image": "/images/parts/DMP-FLT.jpg",
+      "history": [
+        {
+          "id": "h-102-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 80,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "103",
+      "partNumber": "INK-HOS",
+      "description": "Ink hose",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "2 mins ago",
+      "quantity": 50,
+      "priceKsh": 3500,
+      "priceUsd": 7,
+      "category": "Rollers & Motors",
+      "image": "/images/parts/INK-HOS.jpg",
+      "history": [
+        {
+          "id": "h-103-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 50,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "104",
+      "partNumber": "DMP-HOS",
+      "description": "Dampening hose",
+      "warehouse": "WH-South",
+      "status": "In Stock",
+      "lastAction": "14 mins ago",
+      "quantity": 45,
+      "priceKsh": 3200,
+      "priceUsd": 6.5,
+      "category": "Rollers & Motors",
+      "image": "/images/parts/DMP-HOS.jpg",
+      "history": [
+        {
+          "id": "h-104-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 45,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "105",
+      "partNumber": "INK-NOZ",
+      "description": "Ink nozzle",
+      "warehouse": "WH-East",
+      "status": "In Stock",
+      "lastAction": "1 hour ago",
+      "quantity": 60,
+      "priceKsh": 1500,
+      "priceUsd": 3,
+      "category": "Rollers & Motors",
+      "image": "/images/parts/INK-NOZ.jpg",
+      "history": [
+        {
+          "id": "h-105-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 60,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "106",
+      "partNumber": "DMP-NOZ",
+      "description": "Dampening nozzle",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "3 hours ago",
+      "quantity": 55,
+      "priceKsh": 1400,
+      "priceUsd": 2.8,
+      "category": "Rollers & Motors",
+      "image": "/images/parts/DMP-NOZ.jpg",
+      "history": [
+        {
+          "id": "h-106-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 55,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "107",
+      "partNumber": "INK-VLV",
+      "description": "Ink valve",
+      "warehouse": "WH-West",
+      "status": "In Stock",
+      "lastAction": "5 hours ago",
+      "quantity": 15,
+      "priceKsh": 5500,
+      "priceUsd": 11,
+      "category": "Rollers & Motors",
+      "image": "/images/parts/INK-VLV.jpg",
+      "history": [
+        {
+          "id": "h-107-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 15,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "108",
+      "partNumber": "DMP-VLV",
+      "description": "Dampening valve",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "2 mins ago",
+      "quantity": 12,
+      "priceKsh": 5200,
+      "priceUsd": 10.5,
+      "category": "Rollers & Motors",
+      "image": "/images/parts/DMP-VLV.jpg",
+      "history": [
+        {
+          "id": "h-108-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 12,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "109",
+      "partNumber": "INK-HTR",
+      "description": "Ink heater",
+      "warehouse": "WH-South",
+      "status": "Low Stock",
+      "lastAction": "14 mins ago",
+      "quantity": 3,
+      "priceKsh": 18500,
+      "priceUsd": 37,
+      "category": "Rollers & Motors",
+      "image": "/images/parts/INK-HTR.jpg",
+      "history": [
+        {
+          "id": "h-109-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 3,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "110",
+      "partNumber": "DMP-HTR",
+      "description": "Dampening heater",
+      "warehouse": "WH-East",
+      "status": "In Stock",
+      "lastAction": "1 hour ago",
+      "quantity": 5,
+      "priceKsh": 17500,
+      "priceUsd": 35,
+      "category": "Rollers & Motors",
+      "image": "/images/parts/DMP-HTR.jpg",
+      "history": [
+        {
+          "id": "h-110-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 5,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "111",
+      "partNumber": "INK-CLR",
+      "description": "Ink cooler",
+      "warehouse": "WH-North",
+      "status": "Out of Stock",
+      "lastAction": "3 hours ago",
+      "quantity": 0,
+      "priceKsh": 19500,
+      "priceUsd": 39,
+      "category": "Rollers & Motors",
+      "image": "/images/parts/INK-CLR.jpg",
+      "history": [
+        {
+          "id": "h-111-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 0,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "112",
+      "partNumber": "DMP-CLR",
+      "description": "Dampening cooler",
+      "warehouse": "WH-West",
+      "status": "In Stock",
+      "lastAction": "5 hours ago",
+      "quantity": 2,
+      "priceKsh": 18500,
+      "priceUsd": 37,
+      "category": "Rollers & Motors",
+      "image": "/images/parts/DMP-CLR.jpg",
+      "history": [
+        {
+          "id": "h-112-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 2,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "113",
+      "partNumber": "INK-SNS",
+      "description": "Ink sensor",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "2 mins ago",
+      "quantity": 10,
+      "priceKsh": 9500,
+      "priceUsd": 19,
+      "category": "Rollers & Motors",
+      "image": "/images/parts/INK-SNS.jpg",
+      "history": [
+        {
+          "id": "h-113-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 10,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "114",
+      "partNumber": "DMP-SNS",
+      "description": "Dampening sensor",
+      "warehouse": "WH-South",
+      "status": "In Stock",
+      "lastAction": "14 mins ago",
+      "quantity": 8,
+      "priceKsh": 9200,
+      "priceUsd": 18.5,
+      "category": "Rollers & Motors",
+      "image": "/images/parts/DMP-SNS.jpg",
+      "history": [
+        {
+          "id": "h-114-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 8,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "115",
+      "partNumber": "INK-MTR",
+      "description": "Ink motor",
+      "warehouse": "WH-East",
+      "status": "Low Stock",
+      "lastAction": "1 hour ago",
+      "quantity": 2,
+      "priceKsh": 22500,
+      "priceUsd": 45,
+      "category": "Rollers & Motors",
+      "image": "/images/parts/INK-MTR.jpg",
+      "history": [
+        {
+          "id": "h-115-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 2,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    },
+    {
+      "id": "116",
+      "partNumber": "DMP-MTR",
+      "description": "Dampening motor",
+      "warehouse": "WH-North",
+      "status": "In Stock",
+      "lastAction": "3 hours ago",
+      "quantity": 4,
+      "priceKsh": 21500,
+      "priceUsd": 43,
+      "category": "Rollers & Motors",
+      "image": "/images/parts/DMP-MTR.jpg",
+      "history": [
+        {
+          "id": "h-116-0",
+          "date": "2026-04-20T13:26:44.946Z",
+          "action": "Creation",
+          "quantity": 4,
+          "user": "System Admin",
+          "note": "Initial import to catalog"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "profile": {
+      "name": "",
+      "email": "",
+      "phone": "",
+      "avatar": ""
+    },
+    "theme": "light",
+    "notifications": {
+      "email": true,
+      "push": true,
+      "sound": true
+    },
+    "display": {
+      "itemsPerPage": 25,
+      "defaultView": "Table"
+    }
+  },
+  "invoices": [],
+  "drafts": [],
+  "recentSearches": []
+}

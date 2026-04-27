@@ -1,0 +1,8 @@
+{
+  "name": "Printex Inventory Management",
+  "description": "Production-ready industrial inventory system. Functions fully in local mode with optional Gemini AI enhancements for search and invoice processing.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
+

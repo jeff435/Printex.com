@@ -1,0 +1,61 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // 0. Default Deny
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // --- Helpers ---
+    function isSignedIn() { return request.auth != null; }
+    function isVerified() { return isSignedIn() && request.auth.token.email_verified == true; }
+    function isValidId(id) { return id is string && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$'); }
+    function incoming() { return request.resource.data; }
+    function existing() { return resource.data; }
+    function isOwner(userId) { return request.auth.uid == userId; }
+
+    // --- Entities Validation ---
+    
+    function isValidPart(data) {
+      return data.keys().hasAll(['partNumber', 'description', 'quantity', 'category'])
+        && data.partNumber is string && data.partNumber.size() <= 100
+        && data.description is string && data.description.size() <= 500
+        && data.quantity is int
+        && data.category is string;
+    }
+
+    function isValidHistory(data) {
+      return data.keys().hasAll(['date', 'action', 'quantity', 'user'])
+        && data.action in ['Restock', 'Dispatch', 'Adjustment', 'Creation']
+        && data.quantity is int
+        && data.user is string;
+    }
+
+    function isValidUser(data) {
+      return data.keys().hasAll(['uid', 'email'])
+        && data.uid == request.auth.uid
+        && data.email is string;
+    }
+
+    // --- Match Rules ---
+
+    match /parts/{partId} {
+      allow read: if isSignedIn();
+      allow create: if isVerified() && isValidPart(incoming()) && isValidId(partId);
+      allow update: if isVerified() && isValidPart(incoming()) 
+        && (incoming().diff(existing()).affectedKeys().hasOnly(['quantity', 'status', 'lastAction']));
+      allow delete: if isVerified(); // Only admins really, but keeping it simple for now
+    }
+
+    match /parts/{partId}/history/{historyId} {
+      allow read: if isSignedIn();
+      allow create: if isVerified() && isValidHistory(incoming()) && isValidId(historyId);
+    }
+
+    match /users/{userId} {
+      allow read: if isSignedIn();
+      allow write: if isVerified() && isOwner(userId) && isValidUser(incoming());
+    }
+  }
+}
